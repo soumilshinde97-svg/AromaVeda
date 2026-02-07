@@ -8,9 +8,9 @@ import { ProductCard } from "@/components/ProductCard";
 const HERO_IMAGE = "https://images.unsplash.com/photo-1602609041285-d852a42531a7?q=80&w=2070&auto=format&fit=crop"; 
 
 const FEATURED_PRODUCTS = [
-  { name: "Rose", image: "/images/rose.jpg", description: "The classic scent of blooming roses for love and harmony." },
-  { name: "Chandan", image: "/images/chandan.jpg", description: "Pure sandalwood fragrance for meditation and calmness." },
-  { name: "Mogra", image: "/images/mogra.jpg", description: "Sweet jasmine notes to uplift your spirit." },
+  { name: "Rose Agarbatti", image: "/images/rose.jpg", description: "The classic scent of blooming roses for love and harmony." },
+  { name: "Chandan Agarbatti", image: "/images/chandan.jpg", description: "Pure sandalwood fragrance for meditation and calmness." },
+  { name: "Mogra Agarbatti", image: "/images/mogra.jpg", description: "Sweet jasmine notes to uplift your spirit." },
 ];
 
 export default function Home() {
